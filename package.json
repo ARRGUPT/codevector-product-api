@@ -8,7 +8,8 @@
     "dev": "nodemon server.js",
     "db:up": "docker compose up -d",
     "db:down": "docker compose down",
-    "seed": "node scripts/seedProducts.js"
+    "seed": "node scripts/seedProducts.js",
+    "test": "node --test"
   },
   "keywords": [],
   "author": "",
