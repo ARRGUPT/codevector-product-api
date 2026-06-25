@@ -1,6 +1,11 @@
+import dns from "dns";
 import "dotenv/config";
 import mongoose from "mongoose";
 import Product from "../src/modules/product/product.model.js";
+
+// dotenv.config();
+
+dns.setServers(["8.8.8.8", "8.8.4.4"]);
 
 const TOTAL_PRODUCTS = 200000;
 const BATCH_SIZE = 5000;

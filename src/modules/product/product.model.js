@@ -18,7 +18,7 @@ const productSchema = new mongoose.Schema(
       min: 0,
     },
   },
-  { timestamps: true },
+  { timestamps: true, collection: "products" },
 );
 
 productSchema.index({ createdAt: -1, _id: -1 });
