@@ -128,3 +128,9 @@ src/
 scripts/
   seedProducts.js
 ```
+
+### Live Links
+
+- Home: [https://codevector-product-api-g3wu.onrender.com/](https://codevector-product-api-g3wu.onrender.com/)
+- Products: [https://codevector-product-api-g3wu.onrender.com/api/products/](https://codevector-product-api-g3wu.onrender.com/api/products/)
+- Products with filters: [https://codevector-product-api-g3wu.onrender.com/api/products/?category=electronics&limit=4&cursor=eyJjcmVhdGVkQXQiOiIyMDI2LTA2LTI1VDE3OjM1OjU2LjI4NVoiLCJpZCI6IjZhM2Q2NmZjZjliODUyOTUzOWE1MGRmZSJ9&snapshot=2026-06-25T18:18:46.342Z](https://codevector-product-api-g3wu.onrender.com/api/products/?category=electronics&limit=4&cursor=eyJjcmVhdGVkQXQiOiIyMDI2LTA2LTI1VDE3OjM1OjU2LjI4NVoiLCJpZCI6IjZhM2Q2NmZjZjliODUyOTUzOWE1MGRmZSJ9&snapshot=2026-06-25T18:18:46.342Z)
